@@ -1,0 +1,1 @@
+if (Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*','HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*' -EA 0 | ? DisplayName -like 'Dell Optimizer*') { exit 1 } else { exit 0 }
